@@ -1,0 +1,78 @@
+
+[
+  {
+    "id": 1,
+    "name": "Region A",
+    "disaster_type": "Flood",
+    "risk_level": "Critical",
+    "population_affected": 120000,
+    "food_supply": 40,
+    "water_supply": 20,
+    "shelter_capacity": 60,
+    "medical_need": 85,
+    "recent_alerts": [
+      "Heavy rainfall expected",
+      "Flooding near residential areas"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Region B",
+    "disaster_type": "Wildfire",
+    "risk_level": "High",
+    "population_affected": 80000,
+    "food_supply": 70,
+    "water_supply": 55,
+    "shelter_capacity": 35,
+    "medical_need": 60,
+    "recent_alerts": [
+      "Air quality warning",
+      "Wildfire spreading north"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Region C",
+    "disaster_type": "Heatwave",
+    "risk_level": "High",
+    "population_affected": 150000,
+    "food_supply": 65,
+    "water_supply": 30,
+    "shelter_capacity": 75,
+    "medical_need": 78,
+    "recent_alerts": [
+      "Extreme temperatures expected",
+      "Hospitals reporting heatstroke cases"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Region D",
+    "disaster_type": "Earthquake",
+    "risk_level": "Critical",
+    "population_affected": 95000,
+    "food_supply": 25,
+    "water_supply": 40,
+    "shelter_capacity": 20,
+    "medical_need": 92,
+    "recent_alerts": [
+      "Multiple aftershocks detected",
+      "Several buildings collapsed downtown"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Region E",
+    "disaster_type": "Disease Outbreak",
+    "risk_level": "Critical",
+    "population_affected": 200000,
+    "food_supply": 80,
+    "water_supply": 70,
+    "shelter_capacity": 85,
+    "medical_need": 95,
+    "recent_alerts": [
+      "Rapid increase in infection cases",
+      "Medical facilities reaching capacity"
+    ]
+  }
+]
